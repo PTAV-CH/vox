@@ -2,10 +2,10 @@
 
 End-to-end encrypted voice chat, text chat and screen sharing for a private, invite-only server.
 
-Get `voice.exe` from the [latest release](https://github.com/PTAV-CH/vox/releases/latest). The release notes give its SHA256; to check your download:
+Get the zip from the [latest release](https://github.com/PTAV-CH/vox/releases/latest), unzip it, and start `voice.exe` in its folder `vox`. The release notes give the zip's SHA256; to check your download:
 
 ```
-certutil -hashfile voice.exe SHA256
+certutil -hashfile vox-X.Y.Z.zip SHA256
 ```
 
 ## License
